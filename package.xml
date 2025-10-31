@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>g1</name>
+  <version>0.0.1</version>
+  <description>
+    ROS 2 package for the G1 robot (23 DOF) providing controllers, launch files,
+    and configuration for simulation in Gazebo Sim via ros2_control.
+  </description>
+
+  <maintainer email="user@example.com">User Name</maintainer>
+  <license>MIT</license>
+
+  <!-- Build tool dependencies -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Build dependencies -->
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>ros2_control</depend>
+  <depend>ros2_controllers</depend>
+  <depend>controller_manager</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>ros_gz_sim</depend>
+  <depend>gz_ros2_control</depend>
+  <depend>ros_gz_bridge</depend>
+  <depend>xacro</depend>
+
+  <!-- Test dependencies -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <!-- Export information -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
